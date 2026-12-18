@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official Personal Bio-data of Kommaranahalli Mahalakshmi — B.E. Computer Science &amp; Engineering student at Jain Institute of Technology, Davanagere.">
+  <title>Bio-data — Kommaranahalli Mahalakshmi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__label">Official Profile &amp; Academic Dossier</span>
+      <div class="topbar__meta">
+        <span>Davanagere, Karnataka</span>
+        <a href="mailto:mahalakshmikommaranahalli9@gmail.com">mahalakshmikommaranahalli9@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__monogram" aria-hidden="true">KM</span>
+        <span class="brand__text">
+          <span class="brand__name">Kommaranahalli Mahalakshmi</span>
+          <span class="brand__sub">B.E. Computer Science &amp; Engineering</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">Menu</button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="index.html">Overview</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html" aria-current="page">Bio-data</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="page-header">
+      <div class="container page-header__row">
+        <div>
+          <p class="eyebrow">Document 02 &middot; Personal Information Sheet</p>
+          <h1>Official Bio-data</h1>
+          <p class="page-header__lead">
+            Structured bio-data formatted for academic and institutional submission. Publicly available details are pre-filled directly from GitHub; private personal fields can be added locally before printing.
+          </p>
+        </div>
+        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+          <a class="btn btn--secondary btn--sm" href="resume.html">View Resume</a>
+          <button class="btn btn--primary btn--sm js-print-doc" type="button">Print / Save Bio-data</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="doc-toolbar" role="region" aria-label="Bio-data controls">
+        <nav class="doc-toolbar__nav" aria-label="Bio-data sections">
+          <a href="#personal">Personal Details</a>
+          <a href="#contact-info">Contact</a>
+          <a href="#qualifications">Qualifications</a>
+          <a href="#profile">Technical Profile</a>
+          <a href="#declaration">Declaration</a>
+        </nav>
+        <div class="doc-toolbar__actions">
+          <button class="btn btn--secondary btn--sm" id="toggleEditorBtn" type="button">Fill Private Fields</button>
+          <button class="btn btn--accent btn--sm js-print-doc" type="button">Print A4</button>
+        </div>
+      </div>
+
+      <!-- Optional Client-Side Private Fields Editor (not printed, stored only in browser localStorage) -->
+      <section class="editor-panel" id="biodataEditor" aria-label="Private bio-data fields editor">
+        <h2 class="editor-panel__title">Update Private Fields Locally</h2>
+        <p class="editor-panel__sub">
+          To protect personal privacy, fields not published on GitHub are not hardcoded here. Any details entered below are saved strictly in your own browser (<code>localStorage</code>) and included when you print this page.
+        </p>
+        <div class="editor-grid">
+          <div class="form-group">
+            <label for="inDob">Date of Birth</label>
+            <input class="form-control" id="inDob" type="text" data-input-field="dob" placeholder="e.g., DD Month YYYY">
+          </div>
+          <div class="form-group">
+            <label for="inGender">Gender</label>
+            <input class="form-control" id="inGender" type="text" data-input-field="gender" placeholder="e.g., Female">
+          </div>
+          <div class="form-group">
+            <label for="inParent">Father's / Guardian's Name</label>
+            <input class="form-control" id="inParent" type="text" data-input-field="parentName" placeholder="Full name">
+          </div>
+          <div class="form-group">
+            <label for="inMother">Mother's Name</label>
+            <input class="form-control" id="inMother" type="text" data-input-field="motherName" placeholder="Full name">
+          </div>
+          <div class="form-group">
+            <label for="inNationality">Nationality</label>
+            <input class="form-control" id="inNationality" type="text" data-input-field="nationality" placeholder="e.g., Indian">
+          </div>
+          <div class="form-group">
+            <label for="inMarital">Marital Status</label>
+            <input class="form-control" id="inMarital" type="text" data-input-field="marital" placeholder="e.g., Single">
+          </div>
+          <div class="form-group full">
+            <label for="inLanguages">Languages Known</label>
+            <input class="form-control" id="inLanguages" type="text" data-input-field="languages" placeholder="e.g., Kannada, English, Hindi">
+          </div>
+          <div class="form-group full">
+            <label for="inAddress">Permanent Address</label>
+            <textarea class="form-control" id="inAddress" rows="2" data-input-field="address" placeholder="Door No., Street, Area, Davanagere, Karnataka - PIN"></textarea>
+          </div>
+          <div class="form-group full">
+            <label for="inHobbies">Hobbies / Extracurricular Interests</label>
+            <input class="form-control" id="inHobbies" type="text" data-input-field="hobbies" placeholder="Enter your interests">
+          </div>
+        </div>
+        <div style="display:flex; gap:0.5rem; margin-top:0.5rem; flex-wrap:wrap;">
+          <button class="btn btn--primary btn--sm" id="saveBiodataFields" type="button">Apply to Bio-data</button>
+          <button class="btn btn--secondary btn--sm" id="resetBiodataFields" type="button">Reset to GitHub Data</button>
+        </div>
+      </section>
+
+      <article class="doc-sheet" id="biodataSheet">
+        <header class="doc-sheet__header">
+          <div>
+            <p class="dossier-ref">Bio-data &middot; Ref: KM-BD-2026</p>
+            <h2 class="doc-sheet__name">Bio-data</h2>
+            <p class="doc-sheet__subtitle">Kommaranahalli Mahalakshmi</p>
+            <p style="font-size:0.86rem; color:var(--ink-muted); margin-top:0.35rem;">
+              B.E. — Computer Science &amp; Engineering (3rd Year)<br>
+              Jain Institute of Technology, Davanagere, Karnataka
+            </p>
+          </div>
+          <figure class="doc-sheet__photo">
+            <img src="assets/portrait.jpg" alt="Photograph of Kommaranahalli Mahalakshmi">
+          </figure>
+        </header>
+
+        <!-- I. Personal Details -->
+        <section class="doc-section" id="personal">
+          <h3 class="doc-section__title"><span><span class="num">I.</span> Personal Particulars</span></h3>
+          <div class="table-wrap">
+            <table class="official-table biodata-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Full Name</th>
+                  <td><strong>Kommaranahalli Mahalakshmi</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Current City / State</th>
+                  <td>Davanagere, Karnataka, India</td>
+                </tr>
+                <tr>
+                  <th scope="row">Current Status</th>
+                  <td>Undergraduate Student — B.E. Computer Science &amp; Engineering (3rd Year)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Institution</th>
+                  <td>Jain Institute of Technology, Davanagere</td>
+                </tr>
+                <tr>
+                  <th scope="row">University Curriculum</th>
+                  <td>Visvesvaraya Technological University (VTU)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Date of Birth</th>
+                  <td data-bio-field="dob" data-default="Not publicly listed — click Fill Private Fields before printing" class="field-missing">Not publicly listed — click Fill Private Fields before printing</td>
+                </tr>
+                <tr>
+                  <th scope="row">Gender</th>
+                  <td data-bio-field="gender" data-default="Not publicly listed — update before submission" class="field-missing">Not publicly listed — update before submission</td>
+                </tr>
+                <tr>
+                  <th scope="row">Father's / Guardian's Name</th>
+                  <td data-bio-field="parentName" data-default="Not publicly listed — update before submission" class="field-missing">Not publicly listed — update before submission</td>
+                </tr>
+                <tr>
+                  <th scope="row">Mother's Name</th>
+                  <td data-bio-field="motherName" data-default="Not publicly listed — update before submission" class="field-missing">Not publicly listed — update before submission</td>
+                </tr>
+                <tr>
+                  <th scope="row">Nationality</th>
+                  <td data-bio-field="nationality" data-default="Not publicly listed — update before submission" class="field-missing">Not publicly listed — update before submission</td>
+                </tr>
+                <tr>
+                  <th scope="row">Marital Status</th>
+                  <td data-bio-field="marital" data-default="Not publicly listed — update before submission" class="field-missing">Not publicly listed — update before submission</td>
+                </tr>
+                <tr>
+                  <th scope="row">Languages Known</th>
+                  <td data-bio-field="languages" data-default="Not publicly listed — update before submission" class="field-missing">Not publicly listed — update before submission</td>
+                </tr>
+                <tr>
+                  <th scope="row">Permanent Address</th>
+                  <td data-bio-field="address" data-default="Not publicly listed — update before submission" class="field-missing">Not publicly listed — update before submission</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="field-note">
+            <strong>Privacy Note:</strong> Only verified public information from the GitHub account is stored in this repository. Private particulars (date of birth, parents' names, address, etc.) are intentionally left blank and can be entered privately using <em>Fill Private Fields</em> above before printing or saving as PDF.
+          </p>
+        </section>
+
+        <!-- II. Contact & Online Profiles -->
+        <section class="doc-section" id="contact-info">
+          <h3 class="doc-section__title"><span><span class="num">II.</span> Contact &amp; Online Profiles</span></h3>
+          <div class="table-wrap">
+            <table class="official-table biodata-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Email Address</th>
+                  <td><a href="mailto:mahalakshmikommaranahalli9@gmail.com">mahalakshmikommaranahalli9@gmail.com</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Telephone / Mobile</th>
+                  <td><a href="tel:+919148347604">+91 9148347604</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">GitHub Profile</th>
+                  <td><a href="https://github.com/Mahalakshmi-Kommaranahalli" target="_blank" rel="noopener noreferrer">https://github.com/Mahalakshmi-Kommaranahalli</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">LinkedIn</th>
+                  <td><a href="https://www.linkedin.com/in/mahalakshmi-kommaranahalli-06aba0341/" target="_blank" rel="noopener noreferrer">linkedin.com/in/mahalakshmi-kommaranahalli-06aba0341</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">X (Twitter)</th>
+                  <td><a href="https://x.com/mahalakshmik225" target="_blank" rel="noopener noreferrer">@mahalakshmik225</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Instagram</th>
+                  <td><a href="https://www.instagram.com/its_me_mahaaaa__/" target="_blank" rel="noopener noreferrer">@its_me_mahaaaa__</a></td>
+                </tr>
+                <tr>
+                  <th scope="row">Portfolio Website</th>
+                  <td><a href="https://mahalakshmi-kommaranahalli.github.io/" target="_blank" rel="noopener noreferrer">mahalakshmi-kommaranahalli.github.io</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- III. Academic Qualifications -->
+        <section class="doc-section" id="qualifications">
+          <h3 class="doc-section__title"><span><span class="num">III.</span> Academic Qualifications</span></h3>
+          <div class="table-wrap">
+            <table class="official-table">
+              <thead>
+                <tr>
+                  <th>Degree / Examination</th>
+                  <th>Institution</th>
+                  <th>Duration / Year</th>
+                  <th>Performance / Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>B.E. — Computer Science &amp; Engineering</td>
+                  <td>Jain Institute of Technology, Davanagere</td>
+                  <td class="mono">2024 – 2028 (Exp.)</td>
+                  <td>3rd Year &middot; 8.6 CGPA (2nd Year)</td>
+                </tr>
+                <tr>
+                  <td>Pre-University (12th / PUC — Science)</td>
+                  <td>Sir M V PU College</td>
+                  <td class="mono">2022 – 2024</td>
+                  <td>Completed</td>
+                </tr>
+                <tr>
+                  <td>SSLC (10th Standard)</td>
+                  <td>Sri Gurudeva High School</td>
+                  <td class="mono">Completed 2022</td>
+                  <td>Completed</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- IV. Technical & Personal Profile -->
+        <section class="doc-section" id="profile">
+          <h3 class="doc-section__title"><span><span class="num">IV.</span> Technical &amp; Personal Profile</span></h3>
+          <div class="table-wrap">
+            <table class="official-table biodata-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Career Objective</th>
+                  <td>Motivated third-year Computer Science and Engineering student with an interest in software development, IoT, embedded systems, and machine learning. Eager to apply programming and problem-solving skills through practical projects and contribute to innovative technology solutions.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Areas of Interest</th>
+                  <td>Software Development, Web Technologies, Artificial Intelligence &amp; Machine Learning, IoT &amp; Embedded Systems</td>
+                </tr>
+                <tr>
+                  <th scope="row">Programming Languages</th>
+                  <td>C, Python, Java, JavaScript</td>
+                </tr>
+                <tr>
+                  <th scope="row">Web &amp; Database Skills</th>
+                  <td>HTML5, CSS3, React, Flask, Node.js, Express.js, EJS, SQL, DBMS, MySQL, SQLite, PostgreSQL</td>
+                </tr>
+                <tr>
+                  <th scope="row">AI/ML &amp; IoT</th>
+                  <td>Machine Learning, Scikit-learn, Naive Bayes, SVM, ESP32, LoRa, Arduino, OLED Displays, Sensors</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tools</th>
+                  <td>Git, GitHub, VS Code, Docker, Arduino IDE</td>
+                </tr>
+                <tr>
+                  <th scope="row">Soft Skills</th>
+                  <td>Problem Solving, Teamwork, Communication, Quick Learning, Project Collaboration</td>
+                </tr>
+                <tr>
+                  <th scope="row">Hobbies / Interests</th>
+                  <td data-bio-field="hobbies" data-default="Building practical software projects &amp; exploring emerging technologies">Building practical software projects &amp; exploring emerging technologies</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- V. Key Projects Summary -->
+        <section class="doc-section">
+          <h3 class="doc-section__title"><span><span class="num">V.</span> Representative Projects</span></h3>
+          <div class="table-wrap">
+            <table class="official-table">
+              <thead>
+                <tr>
+                  <th style="width:28%;">Project</th>
+                  <th style="width:52%;">Summary</th>
+                  <th style="width:20%;">Domain</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Vajra-Kavach</strong></td>
+                  <td>Offline, CPU-only cross-script clinical privacy firewall for multi-hospital datasets.</td>
+                  <td>Privacy / Python</td>
+                </tr>
+                <tr>
+                  <td><strong>CampusHub ERP</strong></td>
+                  <td>Node.js, Express, EJS, and MySQL campus management platform deployed on Vercel.</td>
+                  <td>Full-Stack Web</td>
+                </tr>
+                <tr>
+                  <td><strong>AgriMitra AI</strong></td>
+                  <td>Agricultural marketplace with live bidding, price insights, and multilingual voice support.</td>
+                  <td>AI / Web</td>
+                </tr>
+                <tr>
+                  <td><strong>LoRa Smart Irrigation</strong></td>
+                  <td>ESP32, LoRa, soil sensing, and OLED prototype for agricultural telemetry.</td>
+                  <td>IoT / Embedded</td>
+                </tr>
+                <tr>
+                  <td><strong>Landslide Sentinel AI</strong></td>
+                  <td>AI-based landslide risk monitoring and early-warning web project.</td>
+                  <td>AI / ML</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- VI. Declaration -->
+        <section class="declaration" id="declaration">
+          <h3 class="doc-section__title"><span><span class="num">VI.</span> Declaration</span></h3>
+          <p>
+            I hereby declare that the information furnished above is true, complete, and correct to the
+            best of my knowledge and belief.
+          </p>
+          <div class="declaration__sig-row">
+            <div>
+              <p style="margin-bottom:0.25rem;"><strong>Place:</strong> Davanagere, Karnataka</p>
+              <p><strong>Date:</strong> <span class="js-current-date">—</span></p>
+            </div>
+            <div class="declaration__sig">
+              <div class="declaration__line"></div>
+              <p class="declaration__name">Kommaranahalli Mahalakshmi</p>
+              <p style="font-size:0.78rem; color:var(--ink-muted);">Signature of Candidate</p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Kommaranahalli Mahalakshmi</p>
+          <p style="max-width: 48ch; margin-bottom: 0.75rem;">
+            B.E. Computer Science &amp; Engineering student at Jain Institute of Technology, Davanagere.
+            Official Resume, Bio-data, and Project archive sourced from GitHub.
+          </p>
+          <p class="mono" style="font-size: 0.75rem; color: rgba(255,255,255,0.68);">
+            github.com/Mahalakshmi-Kommaranahalli
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Online Profiles</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/Mahalakshmi-Kommaranahalli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/mahalakshmi-kommaranahalli-06aba0341/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://x.com/mahalakshmik225" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+            <li><a href="https://mahalakshmi-kommaranahalli.github.io/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span class="js-current-year">2026</span> Kommaranahalli Mahalakshmi.</span>
+        <span>Built with semantic HTML5, CSS3, jQuery &amp; JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

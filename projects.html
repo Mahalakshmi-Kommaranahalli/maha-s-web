@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Software, AI/ML, IoT, and Academic projects published by Kommaranahalli Mahalakshmi on GitHub.">
+  <title>Projects — Kommaranahalli Mahalakshmi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__label">Official Profile &amp; Academic Dossier</span>
+      <div class="topbar__meta">
+        <span>Davanagere, Karnataka</span>
+        <a href="mailto:mahalakshmikommaranahalli9@gmail.com">mahalakshmikommaranahalli9@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__monogram" aria-hidden="true">KM</span>
+        <span class="brand__text">
+          <span class="brand__name">Kommaranahalli Mahalakshmi</span>
+          <span class="brand__sub">B.E. Computer Science &amp; Engineering</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false">Menu</button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="index.html">Overview</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="page-header">
+      <div class="container page-header__row">
+        <div>
+          <p class="eyebrow">Document 03 &middot; Repository Archive</p>
+          <h1>Projects &amp; Public Repositories</h1>
+          <p class="page-header__lead">
+            Documented projects compiled from repository READMEs, the official resume, and live GitHub API metadata for
+            <a href="https://github.com/Mahalakshmi-Kommaranahalli" target="_blank" rel="noopener noreferrer">Mahalakshmi-Kommaranahalli</a>.
+          </p>
+        </div>
+        <a class="btn btn--secondary btn--sm" href="https://github.com/Mahalakshmi-Kommaranahalli?tab=repositories" target="_blank" rel="noopener noreferrer">Open on GitHub &nearr;</a>
+      </div>
+    </div>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="controls-bar">
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-category="All" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-category="AI &amp; ML" aria-pressed="false">AI &amp; ML</button>
+            <button class="filter-btn" type="button" data-category="Full-Stack &amp; Web" aria-pressed="false">Full-Stack &amp; Web</button>
+            <button class="filter-btn" type="button" data-category="IoT &amp; Security" aria-pressed="false">IoT &amp; Security</button>
+            <button class="filter-btn" type="button" data-category="Academics &amp; Notes" aria-pressed="false">Academics &amp; Notes</button>
+            <button class="filter-btn" type="button" data-category="Interactive &amp; Games" aria-pressed="false">Interactive &amp; Games</button>
+          </div>
+
+          <div class="controls-right">
+            <label for="projectSearch" class="sr-only">Search projects</label>
+            <input class="search-input" id="projectSearch" type="search" placeholder="Search title or technology...">
+            <div class="view-toggle" role="group" aria-label="Switch layout view">
+              <button type="button" class="js-view-mode is-active" data-view="grid" aria-pressed="true">Grid</button>
+              <button type="button" class="js-view-mode" data-view="list" aria-pressed="false">List</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="results-meta" id="projectsCount" aria-live="polite">Loading documented projects...</p>
+        <div class="work-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Live GitHub Repository Table -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>GitHub Repository Index</h2>
+          <span class="mono" id="repoStatus" style="font-size:0.78rem; color: var(--ink-muted);">Fetching public repositories...</span>
+        </div>
+
+        <div class="lang-summary" id="langSummary" style="display:none;">
+          <p class="eyebrow" style="margin-bottom:0.25rem;">Primary Language Distribution</p>
+          <div class="lang-bar" id="langBar" aria-hidden="true"></div>
+          <ul class="lang-legend" id="langLegend"></ul>
+        </div>
+
+        <div class="table-wrap" style="background:var(--bg-sheet);">
+          <table class="official-table">
+            <thead>
+              <tr>
+                <th class="sortable-th" data-sort="name">Repository <span class="sort-ind"></span></th>
+                <th>Description</th>
+                <th class="sortable-th" data-sort="language">Language <span class="sort-ind"></span></th>
+                <th class="sortable-th" data-sort="pushed_at">Last Updated <span class="sort-ind">▼</span></th>
+                <th>Links</th>
+              </tr>
+            </thead>
+            <tbody id="reposTableBody">
+              <tr>
+                <td colspan="5" style="text-align:center; color:var(--ink-muted); padding:1.5rem;">Loading repository index...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">&times;</button>
+      <p class="eyebrow" id="modalCategory" style="margin-bottom:0.4rem;"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc" style="color:var(--ink-body); font-size:0.94rem;"></p>
+      <ul class="modal-highlights" id="modalHighlights"></ul>
+      <ul class="tag-list" id="modalStack"></ul>
+      <div class="modal-actions">
+        <a class="btn btn--primary btn--sm" id="modalRepo" href="#" target="_blank" rel="noopener noreferrer">Open Repository</a>
+        <a class="btn btn--secondary btn--sm" id="modalLive" href="#" target="_blank" rel="noopener noreferrer">Open Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Kommaranahalli Mahalakshmi</p>
+          <p style="max-width: 48ch; margin-bottom: 0.75rem;">
+            B.E. Computer Science &amp; Engineering student at Jain Institute of Technology, Davanagere.
+            Official Resume, Bio-data, and Project archive sourced from GitHub.
+          </p>
+          <p class="mono" style="font-size: 0.75rem; color: rgba(255,255,255,0.68);">
+            github.com/Mahalakshmi-Kommaranahalli
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Online Profiles</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/Mahalakshmi-Kommaranahalli" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/mahalakshmi-kommaranahalli-06aba0341/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://x.com/mahalakshmik225" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+            <li><a href="https://mahalakshmi-kommaranahalli.github.io/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span class="js-current-year">2026</span> Kommaranahalli Mahalakshmi.</span>
+        <span>Built with semantic HTML5, CSS3, jQuery &amp; JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
