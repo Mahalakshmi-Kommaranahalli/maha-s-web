@@ -186,7 +186,9 @@
         if (val) {
           $(this).text(val).removeClass("field-missing");
         } else {
-          $(this).text(defaultText).addClass("field-missing");
+          $(this).text(defaultText);
+          var isPlaceholder = defaultText.indexOf("Not publicly listed") === 0;
+          $(this).toggleClass("field-missing", isPlaceholder);
         }
       });
 
