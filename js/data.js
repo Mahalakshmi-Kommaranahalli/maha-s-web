@@ -294,5 +294,112 @@ window.MK_DATA = {
     { name: "arrowhead", description: "Minimalist infinite logic game", language: "JavaScript", pushed_at: "2026-09-20", html_url: "https://github.com/Mahalakshmi-Kommaranahalli/arrowhead", homepage: "https://mahalakshmi-kommaranahalli.github.io/arrowhead/" },
     { name: "Landslide-Sentinel-AI", description: "AI-based landslide risk monitoring and early-warning project", language: "Python", pushed_at: "2026-09-11", html_url: "https://github.com/Mahalakshmi-Kommaranahalli/Landslide-Sentinel-AI", homepage: "https://mahalakshmi-kommaranahalli.github.io/Landslide-Sentinel-AI/" },
     { name: "MJ-Hospital", description: "Hospital platform web prototype", language: "HTML", pushed_at: "2026-08-19", html_url: "https://github.com/Mahalakshmi-Kommaranahalli/MJ-Hospital", homepage: "https://mj-hospital.vercel.app" }
+  ],
+
+  certificates: [
+    {
+      id: "ignitron-code-rush",
+      title: "Code Rush — 24 Hours Hackathon (AI in Healthcare)",
+      category: "Hackathons",
+      type: "Certificate of Participation",
+      issuer: "GM University, Davangere (IGNITRON 2K26 · Student Affairs & ISTE)",
+      date: "Dec 3–5, 2026",
+      description: "Actively participated in the 24-hour AI in Healthcare hackathon conducted as part of IGNITRON 2K26, the National Level Tech Fest of GM University.",
+      reference: "IGNITRON 2K26",
+      verifyUrl: "",
+      image: "assets/certificates/ignitron-code-rush-2026.jpg",
+      alt: "Certificate of Participation for Code Rush 24 Hours Hackathon (AI in Healthcare) at IGNITRON 2K26, GM University"
+    },
+    {
+      id: "ignitron-startathon",
+      title: "Startathon — IGNITRON 2K26",
+      category: "Tech Fests",
+      type: "Certificate of Participation",
+      issuer: "GM University, Davangere (IGNITRON 2K26 · Student Affairs & ISTE)",
+      date: "Dec 3–5, 2026",
+      description: "Actively participated in Startathon during IGNITRON 2K26, the National Level Tech Fest organized by GM University, Davangere.",
+      reference: "IGNITRON 2K26",
+      verifyUrl: "",
+      image: "assets/certificates/ignitron-startathon-2026.jpg",
+      alt: "Certificate of Participation for Startathon at IGNITRON 2K26, GM University"
+    },
+    {
+      id: "ignitron-engineers-eye",
+      title: "Engineer's Eye — IGNITRON 2K26",
+      category: "Tech Fests",
+      type: "Certificate of Participation",
+      issuer: "GM University, Davangere (IGNITRON 2K26 · Student Affairs & ISTE)",
+      date: "Dec 3–5, 2026",
+      description: "Actively participated in Engineer's Eye during IGNITRON 2K26, the National Level Tech Fest organized by GM University, Davangere.",
+      reference: "IGNITRON 2K26",
+      verifyUrl: "",
+      image: "assets/certificates/ignitron-engineers-eye-2026.jpg",
+      alt: "Certificate of Participation for Engineer's Eye at IGNITRON 2K26, GM University"
+    },
+    {
+      id: "avishkaar-hackathon",
+      title: "24 Hours Hackathon — AVISHKAAR 2026",
+      category: "Hackathons",
+      type: "Certificate of Participation",
+      issuer: "Dept. of CSE, JNNCE, Shivamogga (IEEE Student Branch, IEEE WiE & IIC)",
+      date: "Nov 30 – Dec 1, 2026",
+      description: "Participated in the 24-hour hackathon during AVISHKAAR 2026, a technical fest organized by Jawaharlal Nehru New College of Engineering, Shivamogga, under IEEE Mangalore Subsection.",
+      reference: "AVISHKAAR 2026",
+      verifyUrl: "",
+      image: "assets/certificates/avishkaar-hackathon-2026.jpg",
+      alt: "Certificate of Participation for 24 hrs Hackathon during AVISHKAAR 2026 at JNNCE Shivamogga"
+    },
+    {
+      id: "yugaantar-devforge",
+      title: "DevForge — Yugaantar 2026",
+      category: "Hackathons",
+      type: "Certificate of Participation",
+      issuer: "Scaler School of Technology, Bengaluru (at Jain Institute of Technology, Davangere)",
+      date: "Nov 26–27, 2026",
+      description: "Certificate of participation presented for taking part in DevForge as part of Yugaantar 2026, Scaler School of Technology, held at Jain Institute of Technology, Davangere.",
+      reference: "m5729xdqwcp5dvsdywrn303jrx8jdtdb",
+      verifyUrl: "https://yugaantar.org/certificates/m5729xdqwcp5dvsdywrn303jrx8jdtdb",
+      image: "assets/certificates/yugaantar-devforge-2026.jpg",
+      alt: "Framed Certificate of Participation for DevForge at Yugaantar 2026, Scaler School of Technology"
+    },
+    {
+      id: "bengaluru-tech-summit",
+      title: "Bengaluru Tech Summit 2026 — AI & Beyond",
+      category: "Summits & Meetups",
+      type: "Business Visitor Pass",
+      issuer: "Government of Karnataka — BIEC, Bengaluru",
+      date: "Nov 17–19, 2026",
+      description: "Attended Bengaluru Tech Summit 2026 at BIEC, Bengaluru as a Business Visitor representing Jain Institute of Technology.",
+      reference: "BIEC · Nov 17–19, 2026",
+      verifyUrl: "",
+      image: "assets/certificates/bengaluru-tech-summit-2026.jpg",
+      alt: "Business Visitor pass for Bengaluru Tech Summit 2026 for Mahalakshmi Kommaranahalli"
+    },
+    {
+      id: "microdegree-tech-harate",
+      title: "Tech. ಹರಟೆ Meetup — Cloud Career Accelerator",
+      category: "Summits & Meetups",
+      type: "Certificate of Participation",
+      issuer: "MicroDegree (Incubated at RIIDL, Somaiya Vidyavihar University)",
+      date: "2026",
+      description: "Participated in sessions on resume building, Cloud & DevOps technical interview preparation, HR interview preparation, communication skills, and real-world interview insights.",
+      reference: "TH-420",
+      verifyUrl: "",
+      image: "assets/certificates/microdegree-tech-harate-th420.jpg",
+      alt: "MicroDegree Certificate of Participation for Tech. Harate Meetup, Certificate No TH-420"
+    },
+    {
+      id: "cit-tumakuru-recognition",
+      title: "Stage Recognition — C.I.T. Tumakuru",
+      category: "Recognition",
+      type: "Achievement Photograph",
+      issuer: "C.I.T. (25th Year) · ISTE Karnataka Section & IEI Tumakuru Local Centre",
+      date: "2026",
+      description: "On-stage certificate presentation at C.I.T. Tumakuru, organized in association with the Indian Society for Technical Education (Karnataka Section) and The Institution of Engineers (India), Tumakuru Local Centre.",
+      reference: "ISTE · IEI Tumakuru",
+      verifyUrl: "",
+      image: "assets/certificates/cit-tumakuru-recognition.jpg",
+      alt: "Mahalakshmi Kommaranahalli receiving a framed certificate on stage at C.I.T. Tumakuru"
+    }
   ]
 };

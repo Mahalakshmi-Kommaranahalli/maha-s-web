@@ -618,12 +618,141 @@
     });
   }
 
+  /* ========================================================================
+     Certificates & Achievements Page — Filtering & Lightbox Viewer
+     ======================================================================== */
+  function initCertificatesPage() {
+    var $grid = $("#certGrid");
+    if (!$grid.length) return;
+
+    var certs = DATA.certificates || [];
+    var activeCategory = "All";
+    var currentList = certs.slice();
+    var currentIndex = 0;
+
+    function renderCertificates() {
+      currentList = certs.filter(function (c) {
+        return activeCategory === "All" || c.category === activeCategory;
+      });
+
+      $("#certCount").text(
+        "Showing " + currentList.length + " of " + certs.length + " certificates & achievements"
+      );
+
+      if (!currentList.length) {
+        $grid.html(
+          '<div class="empty-state" style="grid-column: 1 / -1;">No items in this category.</div>'
+        );
+        return;
+      }
+
+      var html = currentList
+        .map(function (c, idx) {
+          var isPortraitPass = c.id === "bengaluru-tech-summit";
+          var mediaClass = isPortraitPass ? "cert-card__media cert-card__media--contain" : "cert-card__media";
+          var verifyLink = c.verifyUrl
+            ? '<a href="' + escapeHtml(c.verifyUrl) + '" target="_blank" rel="noopener noreferrer">Verify &nearr;</a>'
+            : "";
+
+          return (
+            '<article class="cert-card">' +
+            '  <button type="button" class="' + mediaClass + ' js-open-lightbox" data-cert-index="' + idx + '" aria-label="View full image: ' + escapeHtml(c.title) + '">' +
+            '    <img src="' + escapeHtml(c.image) + '" alt="' + escapeHtml(c.alt) + '" loading="lazy">' +
+            '    <span class="cert-card__zoom">View Full</span>' +
+            "  </button>" +
+            '  <div class="cert-card__body">' +
+            '    <div class="work-card__meta">' +
+            '      <span class="work-card__cat">' + escapeHtml(c.category) + "</span>" +
+            '      <span>' + escapeHtml(c.date) + "</span>" +
+            "    </div>" +
+            '    <h3 class="cert-card__title">' + escapeHtml(c.title) + "</h3>" +
+            '    <p class="cert-card__issuer">' + escapeHtml(c.issuer) + "</p>" +
+            '    <p class="cert-card__desc">' + escapeHtml(c.description) + "</p>" +
+            '    <div class="cert-card__footer">' +
+            '      <span class="cert-card__ref">' + escapeHtml(c.type) + (c.reference ? " &middot; " + escapeHtml(c.reference) : "") + "</span>" +
+            '      <div class="cert-card__links">' +
+            '        <button type="button" class="js-open-lightbox" data-cert-index="' + idx + '">Enlarge</button>' +
+            verifyLink +
+            "      </div>" +
+            "    </div>" +
+            "  </div>" +
+            "</article>"
+          );
+        })
+        .join("");
+
+      $grid.html(html);
+    }
+
+    $(".js-cert-filter").on("click", function () {
+      $(".js-cert-filter").removeClass("is-active").attr("aria-pressed", "false");
+      $(this).addClass("is-active").attr("aria-pressed", "true");
+      activeCategory = $(this).attr("data-category") || "All";
+      renderCertificates();
+    });
+
+    /* Accessible Lightbox */
+    var $lightbox = $("#certLightbox");
+    var lastFocused = null;
+
+    function showSlide(index) {
+      if (!currentList.length) return;
+      currentIndex = (index + currentList.length) % currentList.length;
+      var item = currentList[currentIndex];
+      $("#lbMeta").text(item.category + " · " + item.date + " (" + (currentIndex + 1) + " of " + currentList.length + ")");
+      $("#lbTitle").text(item.title);
+      $("#lbIssuer").text(item.issuer);
+      $("#lbImage").attr("src", item.image).attr("alt", item.alt);
+      if (item.verifyUrl) {
+        $("#lbVerify").attr("href", item.verifyUrl).show();
+      } else {
+        $("#lbVerify").hide();
+      }
+    }
+
+    function closeLightbox() {
+      $lightbox.removeClass("is-open").attr("aria-hidden", "true");
+      if (lastFocused) lastFocused.focus();
+    }
+
+    $grid.on("click", ".js-open-lightbox", function () {
+      lastFocused = this;
+      var idx = parseInt($(this).attr("data-cert-index"), 10) || 0;
+      showSlide(idx);
+      $lightbox.addClass("is-open").attr("aria-hidden", "false");
+      $("#lbClose").trigger("focus");
+    });
+
+    $("#lbPrev").on("click", function () {
+      showSlide(currentIndex - 1);
+    });
+
+    $("#lbNext").on("click", function () {
+      showSlide(currentIndex + 1);
+    });
+
+    $("#lbClose").on("click", closeLightbox);
+    $lightbox.on("click", function (e) {
+      if (e.target === this) closeLightbox();
+    });
+
+    $(document).on("keydown", function (e) {
+      if (!$lightbox.hasClass("is-open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") showSlide(currentIndex - 1);
+      if (e.key === "ArrowRight") showSlide(currentIndex + 1);
+    });
+
+    renderCertificates();
+  }
+
   /* Initialize */
   $(function () {
     initGlobal();
     initResumePage();
     initBiodataPage();
     initProjectsPage();
+    initCertificatesPage();
     initContactPage();
   });
 })(jQuery);
